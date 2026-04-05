@@ -69,7 +69,7 @@ If you want to build it yourself you can use something like [pyinstaller](https:
 
 ## Configuration
 
-A configuration file mirroring this one will have everything you need and is automatically created upon first startup in ~/.config/gooeyspackle
+A configuration file mirroring this one will have everything you need and is automatically created upon first startup in ~/.config/gooeyspackle/
 
 ```conf
 [MAIN]

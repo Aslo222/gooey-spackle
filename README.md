@@ -15,7 +15,7 @@ Gooey Spackle is a graphical front end for the wireplumber ctl commands such as 
 </p>
 
 ## Requirements
-#### Running the AppImage:
+#### Running the Executable:
 - pipewire 
 - wireplumber
 - sh or bash
@@ -33,9 +33,9 @@ Gooey Spackle is a graphical front end for the wireplumber ctl commands such as 
 ## Installation
 #### Linux executable:
 
-Simply download the release named `gooeyspackle.tar.gz`
+Simply open the most recent release and download `gooeyspackle`
 
-Then once the [requirements above](#Requirements) are met unpack the `tar.gz` and run `./gooeyspackle`.
+Then once the [requirements above](#Requirements) run `./gooeyspackle`.
 
 Then you can [configure](#Configuration) to your heart's content.
 
